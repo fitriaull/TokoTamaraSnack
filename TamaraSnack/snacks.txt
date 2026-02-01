@@ -1,0 +1,3 @@
+sistik bawang,15000.0,10,bawang daun,tamara snack,250,BAWANG
+sistik keju cheddar,18000.0,10,keju cheddar,tamara,250,KEJU
+sistik kremes,14000.0,16,BALADO,tamara,250,KREMES
